@@ -1,0 +1,307 @@
+.restaurants-section {
+  background-color: #140d09;
+  color: #ffffff;
+  padding: 75px 8%;
+  border-top: 1px solid rgba(255, 140, 90, 0.12);
+}
+
+.restaurants-header {
+  margin-bottom: 28px;
+}
+
+.section-tag {
+  display: inline-block;
+  color: #ff6b35;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  margin-bottom: 8px;
+}
+
+.restaurants-header h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0;
+}
+
+.craving-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 38px;
+}
+
+.craving-pill {
+  background-color: #21150f;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e5e7eb;
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.craving-pill:hover {
+  border-color: #ff5a1f;
+  color: #ffffff;
+}
+
+.craving-pill.active {
+  background: linear-gradient(90deg, #ff6a2b, #e84e10);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(255, 90, 31, 0.35);
+}
+
+.kitchens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 24px;
+}
+
+.kitchen-card {
+  background-color: #1f140e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.kitchen-card:hover,
+.kitchen-card.selected {
+  transform: translateY(-5px);
+  border-color: #ff5a1f;
+}
+
+.kitchen-img-wrap {
+  position: relative;
+  height: 180px;
+}
+
+.kitchen-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.kitchen-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: rgba(20, 13, 9, 0.85);
+  color: #ff8a5b;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 50px;
+}
+
+.kitchen-time {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: #ffffff;
+  color: #140d09;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 50px;
+}
+
+.kitchen-body {
+  padding: 18px;
+}
+
+.kitchen-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.kitchen-top-row h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.kitchen-rating {
+  background-color: #15803d;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.kitchen-specialty {
+  color: #9ca3af;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.kitchen-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.kitchen-area {
+  font-size: 13px;
+  color: #d1d5db;
+}
+
+.view-menu-btn {
+  background: none;
+  border: none;
+  color: #ff6b35;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.view-menu-btn:hover {
+  text-decoration: underline;
+}
+
+/* Instant On-Screen Overlay Menu */
+.menu-fullscreen-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(10, 6, 4, 0.85);
+  backdrop-filter: blur(6px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.menu-modal-window {
+  width: 100%;
+  max-width: 1100px;
+  max-height: 88vh;
+  background-color: #140d09;
+  border: 1px solid rgba(255, 90, 31, 0.4);
+  border-radius: 22px;
+  overflow-y: auto;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+}
+
+.menu-fullscreen-topbar {
+  position: sticky;
+  top: 0;
+  background-color: #140d09;
+  border-bottom: 1px solid rgba(255, 90, 31, 0.25);
+  padding: 18px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.menu-box-sub {
+  font-size: 11px;
+  font-weight: 700;
+  color: #ff6b35;
+  letter-spacing: 1px;
+  display: block;
+}
+
+.menu-topbar-info h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 4px 0 0 0;
+}
+
+.close-menu-pill {
+  background: linear-gradient(90deg, #ff6a2b, #e84e10);
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.close-menu-pill:hover {
+  transform: scale(1.04);
+}
+
+.menu-fullscreen-content {
+  padding: 24px 28px 36px 28px;
+}
+
+
+.menu-items-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.menu-item-card {
+  background-color: #140d09;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu-item-card h4 {
+  font-size: 15px;
+  margin: 0 0 6px 0;
+  color: #ffffff;
+}
+
+.menu-item-price {
+  color: #ff6b35;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.add-dish-btn {
+  background-color: rgba(255, 90, 31, 0.16);
+  border: 1px solid #ff5a1f;
+  color: #ff6b35;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.add-dish-btn:hover,
+.add-dish-btn.added {
+  background-color: #ff5a1f;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .restaurants-section {
+    padding: 50px 5%;
+  }
+
+  .restaurants-header h2 {
+    font-size: 28px;
+  }
+}

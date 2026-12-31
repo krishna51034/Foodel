@@ -1,0 +1,248 @@
+/* 1. Unified Full-Screen Page Container */
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at top, #251812 0%, hsl(20, 20%, 12%) 65%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 20px;
+}
+
+/* 2. Clean Centered Brand Header Above the Form */
+.login-brand {
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.login-brand-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.login-logo-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.login-brand h1 {
+  color: #ff5a1f;
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.login-brand h1 span {
+  color: #ffffff;
+}
+
+/* Hide redundant bulky headline & paragraph so the page stays clean */
+.login-brand h2,
+.login-brand p {
+  display: none;
+}
+
+/* 3. Single Seamless Form Card */
+.login-form-section {
+  width: 100%;
+  max-width: 440px;
+  background-color: #1f140e;
+  border: 1px solid rgba(255, 140, 90, 0.22);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 36px 34px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+}
+
+.back-home-btn {
+  align-self: flex-end;
+  background: rgba(255, 90, 31, 0.14);
+  border: 1px solid rgba(255, 90, 31, 0.35);
+  color: #ff8a5b;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 18px;
+  padding: 6px 14px;
+  border-radius: 50px;
+  transition: all 0.2s ease;
+}
+
+.back-home-btn:hover {
+  background: #ff5a1f;
+  color: #ffffff;
+}
+
+.login-form-section h1 {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 0 6px 0;
+  color: #ffffff;
+}
+
+.login-form-section p {
+  color: #9ca3af;
+  font-size: 14.5px;
+  margin: 0;
+}
+
+/* 4. Form Inputs */
+.login-form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 24px;
+}
+
+.login-form-section input[type="text"],
+.login-form-section input[type="email"],
+.login-form-section input[type="tel"],
+.login-form-section input[type="password"] {
+  width: 100%;
+  padding: 14px 16px;
+  background-color: #140d09;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-form-section input::placeholder {
+  color: #6b7280;
+}
+
+.login-form-section input:focus {
+  border-color: #ff5a1f;
+  box-shadow: 0 0 0 3px rgba(255, 90, 31, 0.15);
+}
+
+/* 5. Compact 2-Column Dropdown Row */
+.select-row-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.auth-select {
+  width: 100%;
+  padding: 14px 36px 14px 14px;
+  background-color: #140d09;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://w3.org' viewBox='0 0 24 24' fill='none' stroke='%23ff6b35' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 15px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-select:focus {
+  border-color: #ff5a1f;
+  box-shadow: 0 0 0 3px rgba(255, 90, 31, 0.15);
+}
+
+.auth-select option {
+  background-color: #1f140e;
+  color: #ffffff;
+}
+
+/* 6. Remember Me & Forgot Password */
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #d1d5db;
+}
+
+.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.login-options a {
+  color: #ff6b35;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-options a:hover {
+  text-decoration: underline;
+}
+
+/* 7. Submit Button */
+.login-submit-btn {
+  background: linear-gradient(90deg, #ff6a2b, #e84e10);
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 4px;
+  box-shadow: 0 6px 18px rgba(232, 78, 16, 0.35);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.login-submit-btn:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(90deg, #ff7a3d, #f05516);
+}
+
+/* 8. Toggle Login / Sign Up Link */
+.toggle-auth-text {
+  margin-top: 20px !important;
+  text-align: center;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.toggle-auth-text a {
+  color: #ff6b35;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.toggle-auth-text a:hover {
+  text-decoration: underline;
+}
+
+/* 9. Mobile Responsive Design */
+@media (max-width: 520px) {
+  .login-form-section {
+    padding: 28px 22px;
+  }
+
+  .login-form-section h1 {
+    font-size: 24px;
+  }
+
+  .select-row-grid {
+    grid-template-columns: 1fr;
+  }
+}
